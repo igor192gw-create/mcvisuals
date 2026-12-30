@@ -1,0 +1,4 @@
+{"schemaVersion":1,"id":"mcvisuals","version":"1.0.0","name":"McVisuals","environment":"client",
+"entrypoints":{"client":["pl.mcvisuals.McVisuals"]},
+"mixins":["mcvisuals.mixins.json"],
+"depends":{"minecraft":"1.21.1","fabricloader":">=0.16.0","fabric-api":"*"}}

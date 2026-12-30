@@ -1,0 +1,2 @@
+{"required":true,"package":"pl.mcvisuals.mixin","compatibilityLevel":"JAVA_21",
+"client":["ClientWorldMixin","BiomeMixin"],"injectors":{"defaultRequire":1}}
